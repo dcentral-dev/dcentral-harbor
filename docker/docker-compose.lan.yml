@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-harbor:
+    build: ..
+    image: dcentral-harbor:latest
+    container_name: dcentral-harbor-lan
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
